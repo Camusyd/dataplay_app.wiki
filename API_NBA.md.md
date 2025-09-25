@@ -5,5 +5,5 @@ El proyecto utiliza el endpoint principal:
 ```python
 from nba_api.stats.endpoints import leaguedashplayerstats
 
-Este conecta con la API oficial de estadísticas de la NBA, obteniendo datos en tiempo real de todos los jugadores por temporada.
+- Este conecta con la API oficial de estadísticas de la NBA, obteniendo datos en tiempo real de todos los jugadores por temporada.
 La información se transforma en un DataFrame con Pandas para luego generar gráficos interactivos.
