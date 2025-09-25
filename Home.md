@@ -14,5 +14,4 @@ Aquí encontrarás la documentación del proyecto, su funcionamiento y la visió
 - [Exportación de Datos](Exportacion.md)
 - [Integración con la Web](IntegracionWeb.md)
 - [Escalabilidad y Futuro](Escalabilidad.md)
-- [Contribuir](Contribuir.md)
 
