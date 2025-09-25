@@ -1,7 +1,7 @@
 # 📚 DataPlay Wiki
 
 ## 📑 Índice
-- [🏠 Inicio](Home.md)
+- [🏠 Inicio](Home)
 - [📖 Introducción](Introduccion.md)
 - [⚙️ Arquitectura del Proyecto](Arquitectura.md)
 - [💻 Instalación Local](Instalacion.md)
