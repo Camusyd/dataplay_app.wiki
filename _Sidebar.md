@@ -12,7 +12,6 @@
 - [🧾 Exportación de Datos](Exportación-de-Datos)
 - [🌐 Integración Web](Integración-con-la-Web)
 - [🚀 Escalabilidad y Futuro](Escalabilidad-y-Futuro)
-- [🤝 Contribuir](Contribuir)
 
 ---
 
