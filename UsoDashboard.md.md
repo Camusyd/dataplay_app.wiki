@@ -1,5 +1,3 @@
-### `UsoDashboard.md`
-```markdown
 # 📊 Uso del Dashboard
 
 1. Selecciona temporada y tipo de competición (Regular / Playoffs).
