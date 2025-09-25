@@ -2,16 +2,16 @@
 
 ## 📑 Índice
 - [🏠 Inicio](Home)
-- [📖 Introducción](Introducción)
-- [⚙️ Arquitectura](Arquitectura-del-Proyecto)
-- [💻 Instalación](Instalación-Local)
-- [📊 Uso del Dashboard](Uso-del-Dashboard)
-- [📂 Estructura del Repositorio](Estructura-del-Repositorio)
-- [🔌 API de la NBA](API-de-la-NBA)
-- [📈 Visualizaciones y Filtros](Visualizaciones-y-Filtros)
-- [🧾 Exportación de Datos](Exportación-de-Datos)
-- [🌐 Integración Web](Integración-con-la-Web)
-- [🚀 Escalabilidad y Futuro](Escalabilidad-y-Futuro)
+- [Introducción](Introduccion.md)
+- [Arquitectura del Proyecto](Arquitectura.md)
+- [Instalación Local](Instalacion.md)
+- [Uso del Dashboard](UsoDashboard.md)
+- [Estructura del Repositorio](Repositorio.md)
+- [API de la NBA](API_NBA.md)
+- [Visualizaciones y Filtros](Visualizaciones.md)
+- [Exportación de Datos](Exportacion.md)
+- [Integración con la Web](IntegracionWeb.md)
+- [Escalabilidad y Futuro](Escalabilidad.md)
 
 ---
 
